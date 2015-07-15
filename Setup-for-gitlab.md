@@ -14,7 +14,7 @@ Then add:
     providers:
       - { name: 'syncrocity_oauth2', app_id: 'app_id',
           app_secret: 'app_secret',
-          args: ['http://oauth.server.host.name’, ‘mail.domain'] }
+          args: ['http://oauth.server.host.name', 'mail.domain'] }
 
 And use this if you want:
 
