@@ -20,6 +20,6 @@ Add to gitlab's Gemfile (in /opt/gitlab/embedded/service/gitlab-rails):
 
 Don't forget to run:
 
-    /opt/gitlab/embedded/bin/chpst -e /opt/gitlab/etc/gitlab-rails/env /opt/gitlab/embedded/bin/bundle
+    /opt/gitlab/embedded/bin/chpst -e /opt/gitlab/etc/gitlab-rails/env /opt/gitlab/embedded/bin/bundle install
 
 Callback url: http://gitlab_host.name/users/auth/syncrocity_oauth2/callback
