@@ -2,9 +2,9 @@ Add to gitlab.yml (usual at /var/opt/gitlab/gitlab-rails):
 To section "omniauth":
 
     providers:
-      - { name: 'syncrocity_oauth2', app_id: '2c59e4c9bc6340312833429aa4c1eedc38f0a4e17bfb7deb04c74ed4eb1fef75',
-          app_secret: '4d1c8017463900f9fa3121a09180d088596797ad5f9c5e369882132c495dac1f',
-          args: ['http://localhost:5000’, ‘mail_domain.com'] }
+      - { name: 'syncrocity_oauth2', app_id: 'app_id',
+          app_secret: 'app_secret',
+          args: ['http://oauth.server.host.name’, ‘mail.domain'] }
 
 And use this if you want:
 
