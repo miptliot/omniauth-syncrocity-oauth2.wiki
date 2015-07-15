@@ -17,3 +17,5 @@ And use this if you want:
 Add to gitlab's Gemfile (in /opt/gitlab/embedded/service/gitlab-rails):
     
     gem "omniauth-syncrocity-oauth2", github: 'miptliot/omniauth-syncrocity-oauth2'
+
+Callback url http://gitlab_host.name/users/auth/syncrocity_oauth2/callback
