@@ -24,6 +24,9 @@ And use this if you want:
     # don't want to approve new accounts with administrator
     block_auto_created_users: false
 
+    # try to use oauth2 without login screen
+    auto_sign_in_with_provider: 'syncrocity_oauth2'
+
 Add to gitlab's Gemfile (in /opt/gitlab/embedded/service/gitlab-rails):
     
     gem "omniauth-syncrocity-oauth2", github: 'miptliot/omniauth-syncrocity-oauth2'
